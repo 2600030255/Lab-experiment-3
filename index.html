@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BiteGrid — Mobile-first online food ordering and restaurant discovery platform built with CSS Grid and Flexbox.">
+  <title>BiteGrid | Restaurant Discovery &amp; Ordering</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-bar">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">BG</span>
+        <span class="brand-name">BiteGrid</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#menus">Popular Menus</a></li>
+          <li><a href="#order-summary" class="nav-cta">Order Bag (2)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero & Search Bar -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Fast Local Delivery</p>
+          <h1 id="hero-title">Discover local kitchens &amp; order fresh meals</h1>
+          <p class="hero-subtitle">Browse curated neighborhood spots, filter by craving, and check real-time delivery windows across mobile, tablet, and desktop.</p>
+        </div>
+
+        <form class="search-bar" role="search" aria-label="Search restaurants or dishes">
+          <label for="food-search" class="sr-only">Search cuisine, restaurant, or dish</label>
+          <input
+            type="search"
+            id="food-search"
+            name="q"
+            placeholder="Try wood-fired pizza, biryani, ramen..."
+          >
+          <button type="submit" class="btn btn-primary">Find Food</button>
+        </form>
+      </div>
+    </section>
+
+    
+    <section id="categories" class="section" aria-labelledby="categories-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="categories-title">Food Categories</h2>
+          <p>Tap a category to explore matching kitchens.</p>
+        </div>
+
+        <ul class="category-list">
+          <li><a href="#restaurants" class="category-pill active">All Kitchens</a></li>
+          <li><a href="#restaurants" class="category-pill">Pizza &amp; Pasta</a></li>
+          <li><a href="#restaurants" class="category-pill">South Indian</a></li>
+          <li><a href="#restaurants" class="category-pill">Asian Bowls</a></li>
+          <li><a href="#restaurants" class="category-pill">Burgers &amp; Grills</a></li>
+          <li><a href="#restaurants" class="category-pill">Desserts &amp; Cafe</a></li>
+        </ul>
+      </div>
+    </section>
+
+   
+    <section id="restaurants" class="section section-alt" aria-labelledby="restaurants-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="restaurants-title">Featured Restaurants</h2>
+          <p>Six top-rated kitchens delivering right now.</p>
+        </div>
+
+        <div class="restaurant-grid">
+          <article class="restaurant-card">
+            <div class="card-media media-pizza" aria-hidden="true">
+              <span class="badge">Top Rated</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Hearth &amp; Flour</h3>
+                <span class="rating" aria-label="Rated 4.8 out of 5">4.8 ★</span>
+              </div>
+              <p class="cuisine">Wood-Fired Pizza · Italian</p>
+              <p class="summary">Sourdough margherita, truffle mushroom flatbreads, and crisp arugula salads baked to order.</p>
+              <div class="card-meta">
+                <span>25–35 min</span>
+                <span>$2.49 delivery</span>
+              </div>
+              <a href="#menus" class="card-action">View Menu</a>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="card-media media-spice" aria-hidden="true">
+              <span class="badge">Chef Pick</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Deccan Leaf Kitchen</h3>
+                <span class="rating" aria-label="Rated 4.9 out of 5">4.9 ★</span>
+              </div>
+              <p class="cuisine">South Indian · Tiffins &amp; Meals</p>
+              <p class="summary">Crisp ghee podi dosas, slow-simmered sambar, filter kaapi, and aromatic coastal curries.</p>
+              <div class="card-meta">
+                <span>20–30 min</span>
+                <span>Free delivery</span>
+              </div>
+              <a href="#menus" class="card-action">View Menu</a>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="card-media media-noodle" aria-hidden="true">
+              <span class="badge">Fast Prep</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Kuroda Noodle Bar</h3>
+                <span class="rating" aria-label="Rated 4.7 out of 5">4.7 ★</span>
+              </div>
+              <p class="cuisine">Ramen · Japanese Street Food</p>
+              <p class="summary">14-hour tonkotsu and spicy miso broths topped with charred chashu, ajitama egg, and scallions.</p>
+              <div class="card-meta">
+                <span>30–40 min</span>
+                <span>$1.99 delivery</span>
+              </div>
+              <a href="#menus" class="card-action">View Menu</a>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="card-media media-grill" aria-hidden="true">
+              <span class="badge">Popular</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Ember &amp; Brioche</h3>
+                <span class="rating" aria-label="Rated 4.6 out of 5">4.6 ★</span>
+              </div>
+              <p class="cuisine">Smash Burgers · Fries</p>
+              <p class="summary">Lacy-edged double smash patties on toasted potato buns with house pickles and rosemary fries.</p>
+              <div class="card-meta">
+                <span>20–30 min</span>
+                <span>$2.49 delivery</span>
+              </div>
+              <a href="#menus" class="card-action">View Menu</a>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="card-media media-bowl" aria-hidden="true">
+              <span class="badge">Healthy</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Verdant Grain Co.</h3>
+                <span class="rating" aria-label="Rated 4.8 out of 5">4.8 ★</span>
+              </div>
+              <p class="cuisine">Mediterranean · Harvest Bowls</p>
+              <p class="summary">Lemon-herb quinoa, roasted chickpeas, whipped feta, pickled red onion, and tahini drizzle.</p>
+              <div class="card-meta">
+                <span>15–25 min</span>
+                <span>$1.49 delivery</span>
+              </div>
+              <a href="#menus" class="card-action">View Menu</a>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="card-media media-cafe" aria-hidden="true">
+              <span class="badge">New</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Fig &amp; Crumb Bakehouse</h3>
+                <span class="rating" aria-label="Rated 4.9 out of 5">4.9 ★</span>
+              </div>
+              <p class="cuisine">Bakery · Artisanal Coffee</p>
+              <p class="summary">Flaky cardamom knots, Basque burnt cheesecake slices, cold brew, and seasonal fruit tarts.</p>
+              <div class="card-meta">
+                <span>20–30 min</span>
+                <span>$1.99 delivery</span>
+              </div>
+              <a href="#menus" class="card-action">View Menu</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="menus" class="section" aria-labelledby="menus-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="menus-title">Popular Menu Highlights</h2>
+          <p>Quick-add signature items across top kitchens.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-item">
+            <div>
+              <h3>Margherita DOP Pizza</h3>
+              <p>San Marzano tomato, fresh fior di latte, basil, extra-virgin olive oil.</p>
+            </div>
+            <div class="menu-price-row">
+              <span class="price">$14.50</span>
+              <button type="button" class="btn btn-sm">Add</button>
+            </div>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Masala Roast Dosa Combo</h3>
+              <p>Served with three chutneys, lentil sambar, and South Indian filter coffee.</p>
+            </div>
+            <div class="menu-price-row">
+              <span class="price">$11.00</span>
+              <button type="button" class="btn btn-sm">Add</button>
+            </div>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Spicy Miso Ramen</h3>
+              <p>Rich broth, chewy wheat noodles, sweet corn, bamboo shoots, chili oil.</p>
+            </div>
+            <div class="menu-price-row">
+              <span class="price">$15.75</span>
+              <button type="button" class="btn btn-sm">Add</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="order-summary" class="site-footer">
+    <div class="container footer-bar">
+      <p><strong>BiteGrid</strong> · Responsive Grid &amp; Flexbox Demo</p>
+      <p class="footer-note">Mobile-first layout with fluid spacing, media queries, and container queries.</p>
+    </div>
+  </footer>
+</body>
+</html>
